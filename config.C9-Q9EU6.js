@@ -1,0 +1,1 @@
+import{s as n}from"./index.LTAaOxwH.js";function t(t){return n({url:"/admin/config",method:"get",params:t?{key:t}:{}})}function a(t){return n({url:"/admin/config",method:"put",data:t})}function r(){return n({url:"/admin/config/all",method:"get"})}export{r as a,t as g,a as u};
